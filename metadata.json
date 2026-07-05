@@ -1,0 +1,13 @@
+<<<<<<< HEAD
+{
+  "name": "Fintrack App",
+  "description": "A comprehensive finance tracking application for managing expenses, budgets, and financial goals.",
+  "requestFramePermissions": []
+}
+=======
+{
+  "name": "Fintrack App",
+  "description": "A comprehensive finance tracking application for managing expenses, budgets, and financial goals.",
+  "requestFramePermissions": []
+}
+>>>>>>> a7b8bddc07d439b465519a30364ec2c765c50199

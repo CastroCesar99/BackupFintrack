@@ -1,0 +1,35 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/"
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Access-Control-Allow-Origin",
+            "value": "*"
+          }
+        ]
+      }
+    ],
+    "authorizedDomains": [
+<<<<<<< HEAD
+      "6000-firebase-studio-1747249310377.cluster-uf6urqn4lned4spwk4xorq6bpo.cloudworkstations.dev",
+      "localhost"
+=======
+      "34313-firebase-fintrackapp-1754659687803.cluster-vpxjqdstfzgs6qeiaf7rdlsqrc.cloudworkstations.dev"
+>>>>>>> a7b8bddc07d439b465519a30364ec2c765c50199
+    ]
+  }
+}
